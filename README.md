@@ -1,244 +1,318 @@
-<div id="top" align="center">
+# vue-mobile-cli
 
-<img src="https://cdn.jsdelivr.net/gh/vue-zone/static/cover.png" alt="cover" />
+一个精简的 H5 移动端模板，基于 Vue 3 + Vite + Vant + UnoCSS + Pinia + TypeScript。
 
-<h1 align="center">vue3-vant-mobile</h1>
+## 快速开始
 
-English / [简体中文](./README.zh-CN.md)
-
-An mobile web apps template based on the Vue 3 ecosystem.
-
-一个基于 Vue 3 生态系统的移动 web 应用模板，帮助你快速完成业务开发。
-
-<p>
-<img src="https://img.shields.io/github/license/vue-zone/vue3-vant-mobile" alt="license" />
-<img src="https://img.shields.io/github/package-json/v/vue-zone/vue3-vant-mobile" alt="version" />
-<img src="https://img.shields.io/github/repo-size/vue-zone/vue3-vant-mobile" alt="repo-size" />
-<img src="https://img.shields.io/github/languages/top/vue-zone/vue3-vant-mobile" alt="languages" />
-<img src="https://img.shields.io/github/issues-closed/vue-zone/vue3-vant-mobile" alt="issues" />
-</p>
-
-[🌐预览](https://vue3-vant-mobile.netlify.app) / [📖文档](https://vue-zone.github.io/docs/vue3-vant-mobile/) / [🗨️交流](https://github.com/vue-zone/vue3-vant-mobile/issues/56) / [📝反馈](https://github.com/vue-zone/vue3-vant-mobile/issues)
-
-[![Netlify Status](https://api.netlify.com/api/v1/badges/e6828bd2-2904-4c3e-a67c-b97d32aa1275/deploy-status)](https://app.netlify.com/sites/vue3-vant-mobile/deploys)
-
-</div>
-
-<br>
-
-## Features
-
-- ⚡️ [Vue 3](https://github.com/vuejs/core), [Vite 8](https://github.com/vitejs/vite), [pnpm](https://pnpm.io/) - born with fastness
-
-- 🗂 [File based routing](./src/router)
-
-- 📦 [Components auto importing](./src/components)
-
-- 🍍 [State Management via Pinia](https://pinia.vuejs.org)
-
-- 📲 [PWA](https://github.com/antfu/vite-plugin-pwa)
-
-- 🎨 [UnoCSS](https://github.com/antfu/unocss) - the instant on-demand atomic CSS engine
-
-- 🌍 [I18n ready](./src/locales)
-
-- 🔥 Use the [new `<script setup>` syntax](https://github.com/vuejs/rfcs/pull/227)
-
-- 📥 [APIs auto importing](https://github.com/antfu/unplugin-auto-import) - use Composition API and others directly
-
-- 💪 TypeScript, of course
-
-- 💾 [Mock](https://github.com/pengzhanbo/vite-plugin-mock-dev-server) server Support
-
-- 🌈 Git hooks - lint and commit
-
-- 🪶 [Vant](https://github.com/youzan/vant) - Vue UI library for mobile web apps
-
-- 🔭 [vConsole](https://github.com/vadxq/vite-plugin-vconsole) - the developer tool for mobile web page
-
-- 📱 Browser adaptation - use viewport vw/vh units
-
-- 💻 [Desktop optimization](https://github.com/wswmsword/postcss-mobile-forever) - the mobile area
-
-- 🌓 Dark Mode Support
-
-- 🛡️ Configure [ESM](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Modules) as default
-
-- ☁️ Deploy on [Netlify](https://www.netlify.com), zero-config
-
-<br>
-
-## Pre-packed
-
-### UI Frameworks
-
-- [UnoCSS](https://github.com/antfu/unocss) - The instant on-demand atomic CSS engine
-- [Vant](https://github.com/youzan/vant) - Vue UI library for mobile web apps
-  - [`vant-touch-emulator`](https://github.com/youzan/vant/tree/main/packages/vant-touch-emulator) - Simulate mobile touch events on the desktop
-  - [`vant-use`](https://github.com/youzan/vant/tree/main/packages/vant-use) - Built-in composition APIs of Vant
-
-### Plugins
-
-- [Vue Router](https://github.com/vuejs/router)
-- [Pinia](https://pinia.vuejs.org) - Intuitive, type safe, light and flexible Store for Vue using the composition api
-  - [`pinia-plugin-persistedstate`](https://github.com/prazdevs/pinia-plugin-persistedstate) - Configurable persistence and rehydration of Pinia stores
-- [Vue I18n](https://github.com/intlify/vue-i18n-next) - Internationalization
-  - [`unplugin-vue-i18n`](https://github.com/intlify/bundle-tools/tree/main/packages/unplugin-vue-i18n) - unplugin for Vue I18n
-- [unplugin-vue-components](https://github.com/antfu/unplugin-vue-components) - components auto import
-- [unplugin-auto-import](https://github.com/antfu/unplugin-auto-import) - Directly use Vue Composition API and others without importing
-- [vite-plugin-vconsole](https://github.com/vadxq/vite-plugin-vconsole) - A lightweight, extendable front-end developer tool for mobile web page
-- [vite-plugin-mock-dev-server](https://github.com/pengzhanbo/vite-plugin-mock-dev-server) - Vite Plugin for API mock dev server
-- [postcss-mobile-forever](https://github.com/wswmsword/postcss-mobile-forever) - To adapt different displays by one mobile viewport
-- [vite-plugin-vue-devtools](https://github.com/vuejs/devtools-next) - Designed to enhance the Vue developer experience
-- [vueuse](https://github.com/antfu/vueuse) - collection of useful composition APIs
-- [@unhead/vue v2](https://github.com/unjs/unhead) - manipulate document head reactively
-- [vite-plugin-pwa](https://github.com/antfu/vite-plugin-pwa) - PWA
-- [vite-plugin-sitemap](https://github.com/jbaubree/vite-plugin-sitemap) - sitemap and robots generator
-
-### Coding Style
-
-- Use Composition API with [`<script setup>` SFC syntax](https://github.com/vuejs/rfcs/pull/227)
-- [ESLint](https://eslint.org/) with [@antfu/eslint-config](https://github.com/antfu/eslint-config), single quotes, no semi
-
-### Dev tools
-
-- [TypeScript](https://www.typescriptlang.org/)
-- [pnpm](https://pnpm.js.org/) - fast, disk space efficient package manager
-- [Netlify](https://www.netlify.com/) - zero-config deployment
-- [VS Code Extensions](./.vscode/extensions.json)
-  - [Volar](https://marketplace.visualstudio.com/items?itemName=Vue.volar) - Vue 3 `<script setup>` IDE support
-  - [Unocss](https://marketplace.visualstudio.com/items?itemName=antfu.unocss) - UnoCSS for VS Code
-  - [Goto Alias](https://marketplace.visualstudio.com/items?itemName=antfu.goto-alias) - Go to Definition following alias redirections
-  - [Iconify IntelliSense](https://marketplace.visualstudio.com/items?itemName=antfu.iconify) - Icon inline display and autocomplete
-  - [File Nesting](https://marketplace.visualstudio.com/items?itemName=antfu.file-nesting) - Config of File Nesting for VS Code
-  - [i18n Ally](https://marketplace.visualstudio.com/items?itemName=lokalise.i18n-ally) - All in one i18n support
-  - [ESLint](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint) - Eslint support
-  - [Better JSON5](https://marketplace.visualstudio.com/items?itemName=blueglassblock.better-json5) - JSON5 support
-
-## Try it now
-
-> vue3-vant-mobile requires Node 22.22.0+
-
-### GitHub Template
-
-[Create a repo from this template on GitHub](https://github.com/vue-zone/vue3-vant-mobile/generate)
-
-### Clone to local
-
-If you prefer to do it manually with the cleaner git history
+> 需要 Node `>=22.23.0`、pnpm `>=12.11.2`
 
 ```bash
-pnpm dlx tiged vue-zone/vue3-vant-mobile my-mobile-app # If you don't have pnpm installed, run: npm install -g pnpm
-cd my-mobile-app
+pnpm dlx tiged TwelveFarewell/vue-mobile-cli my-app
+cd my-app
 pnpm i
-```
-
-## Checklist
-
-When you use this template, try follow the checklist to update your info properly
-
-- [ ] Change the author name in `LICENSE`
-- [ ] Change the title in `index.html`
-- [ ] Change the hostname in `vite.config.ts`
-- [ ] Change the favicon in `public`
-- [ ] Clean up the READMEs and remove routes
-
-And, enjoy :)
-
-## Usage
-
-### Development
-
-Just run and visit <http://localhost:3000>
-
-```bash
 pnpm dev
 ```
 
-### Build
+启动后访问 <http://localhost:3000>。
 
-To build the App, run
+拿到模板后建议先改这几处：
 
-```bash
-pnpm build
+- `package.json` 中的 `name`、`description`、`author`、`repository`
+- `src/locales/*.json` 中的 `app.name`（页面标题）
+- `build/vite/index.ts` 中 PWA 的 `name` / `short_name`
+- `public/` 下的 favicon 与 PWA 图标
+- `LICENSE` 中的作者名
+
+## 常用命令
+
+| 命令                          | 说明                                 |
+| ----------------------------- | ------------------------------------ |
+| `pnpm dev`                    | 本地开发（含 Mock 服务）             |
+| `pnpm build:dev`              | 类型检查 + 以 `development` 模式构建 |
+| `pnpm build:pro`              | 类型检查 + 以 `production` 模式构建  |
+| `pnpm preview`                | 预览构建产物                         |
+| `pnpm lint` / `pnpm lint:fix` | ESLint 检查 / 自动修复               |
+| `pnpm typecheck`              | `vue-tsc` 类型检查                   |
+| `pnpm release`                | 使用 bumpp 升级版本号并打 tag 推送   |
+
+提交代码时会通过 git hooks 自动执行 `eslint --fix`，并用 commitlint 校验提交信息（[Conventional Commits](https://www.conventionalcommits.org/) 规范，如 `feat: xxx`、`fix: xxx`）。
+
+## 目录结构
+
+```text
+├─ build/vite/          # Vite 插件配置（index.ts）、依赖预构建（optimize.ts）、vConsole
+├─ mock/                # 本地 Mock 接口
+├─ public/              # 静态资源（favicon、PWA 图标）
+├─ src/
+│  ├─ api/              # 接口定义
+│  ├─ assets/           # 需要经过构建处理的资源
+│  ├─ components/       # 全局组件（自动注册）
+│  ├─ composables/      # 组合式函数（自动导入）
+│  ├─ config/routes.ts  # 根路由列表（隐藏导航栏返回按钮）
+│  ├─ locales/          # 国际化语言包
+│  ├─ pages/            # 页面，文件即路由
+│  ├─ router/           # 路由实例与全局守卫
+│  ├─ stores/           # Pinia 状态
+│  ├─ styles/           # 全局样式、Vant 主题变量
+│  ├─ types/            # 类型声明（部分为自动生成）
+│  └─ utils/            # 请求封装、i18n、页面标题等工具
+├─ .env*                # 环境变量
+├─ postcss.config.ts    # 移动端适配（px → vw）
+├─ uno.config.ts        # UnoCSS 配置
+└─ vite.config.ts       # Vite 主配置（端口、代理、别名）
 ```
 
-And you will see the generated file in `dist` that ready to be served.
+## 页面尺寸与适配
 
-### Deploy on Netlify
+模板使用 [postcss-mobile-forever](https://github.com/wswmsword/postcss-mobile-forever)，在构建时把 CSS 中的 `px` 转成 `vw`。**开发时直接按设计稿写 `px` 即可**。在桌面浏览器中，页面会被限制在最大宽度内并居中显示。
 
-Go to [Netlify](https://app.netlify.com/start) and select your clone, `OK` along the way, and your App will be live in a minute.
+配置在 [postcss.config.ts](./postcss.config.ts)：
 
-## Community 👏
+```ts
+export default {
+  plugins: {
+    'postcss-mobile-forever': {
+      appSelector: '#app',
+      viewportWidth: 375, // 设计稿宽度
+      maxDisplayWidth: 600, // 页面最大显示宽度，超过后不再放大
+      border: true, // 桌面端显示时两侧是否加边框
+      rootContainingBlockSelectorList, // 需要按视口定位的 fixed 元素
+    },
+  },
+}
+```
 
-We recommend that [issue](https://github.com/vue-zone/vue3-vant-mobile/issues) be used for problem feedback, or [Wechat group](https://github.com/vue-zone/vue3-vant-mobile/issues/56).
+- **调整设计稿宽度**：修改 `viewportWidth`。注意 Vant 组件按 375 设计，并且也会被转换，所以如果设计稿是 750，**建议保持 375，把设计稿上的尺寸除以 2 再写**。否则 Vant 组件会整体缩小一半。
+- **调整最大宽度**：修改 `maxDisplayWidth`。
+- **fixed 元素**：在桌面端，`position: fixed` 的元素需要相对 `#app` 而不是整个视口定位。如果你自己写了底部栏、悬浮按钮等 fixed 元素，请把它的选择器加到 `rootContainingBlockSelectorList` 里。
+- 修改 `postcss.config.ts` 后**需要重启** dev 服务。
 
-## Donation ☕
+**行内样式**不会经过 PostCSS 处理，需要手动转换：
 
-[Buy Me a Coffee](https://github.com/cwandev/sponsor)
+```vue
+<script setup lang="ts">
+import vw from '@/utils/inline-px-to-vw'
+</script>
 
-<h2 align="center">💝 Our Sponsors 💝</h2>
+<template>
+  <div :style="{ marginTop: vw(16) }" />
+</template>
+```
 
-<p align="center">
-Your sponsorship will help us continue to iterate on this exciting project! 🚀
-</p>
+如果修改了 `viewportWidth` / `maxDisplayWidth`，记得同步修改 [src/utils/inline-px-to-vw.ts](./src/utils/inline-px-to-vw.ts) 中的 `idealWidth` / `maxWidth`。
 
-<p align="center">
-<a href="https://github.com/keyFeng"><img src="https://avatars.githubusercontent.com/u/52267976?v=4" width="60px" alt="keyFeng" /></a>
-<a href="https://github.com/ljt990218"><img src="https://avatars.githubusercontent.com/u/50509815?v=4" width="60px" alt="ljt990218" /></a>
-<a href="https://github.com/heked"><img src="https://avatars.githubusercontent.com/u/14127731?v=4" width="60px" alt="heked" /></a>
-<a href="https://github.com/topcnm"><img src="https://avatars.githubusercontent.com/u/8057893?v=4" width="60px" alt="topcnm" /></a>
-<a href="https://github.com/qiyue2015"><img src="https://avatars.githubusercontent.com/u/11554433?v=4" width="60px" alt="qiyue2015" /></a>
-<a href="https://github.com/scc0"><img src="https://avatars.githubusercontent.com/u/45963033?v=4" width="60px" alt="scc0" /></a>
-<a href="https://github.com/xiaminxi"><img src="https://avatars.githubusercontent.com/u/37994820?v=4" width="60px" alt="xiaminxi" /></a>
-<a href="https://github.com/wangpeng00544"><img src="https://avatars.githubusercontent.com/u/54630102?v=4" width="60px" alt="wangpeng00544" /></a>
-<a href="https://github.com/ljgx"><img src="https://avatars.githubusercontent.com/u/59424192?v=4" width="60px" alt="ljgx" /></a>
-<a href="https://github.com/3026546679"><img src="https://avatars.githubusercontent.com/u/36257162?v=4" width="60px" alt="3026546679" /></a>
-<a href="https://github.com/shuilong001"><img src="https://avatars.githubusercontent.com/u/219820297?v=4" width="60px" alt="shuilong001" /></a>
-<a href="https://github.com/Josnzhou"><img src="https://avatars.githubusercontent.com/u/10320392?v=4" width="60px" alt="Josnzhou" /></a>
-</p>
+UnoCSS 已配置为把 `rem` 输出成 `px`（见 [uno.config.ts](./uno.config.ts)），所以 `p-4`、`text-sm` 等原子类同样会被转换成 `vw`。
 
-<h2 align="center">
-💪 Contributors 💪
-</h2>
+## 路由
 
-<p align="center">
-Our contributors have made this project better. Thank you! 🙏
-</p>
+### 新增页面
 
-<p align="center">
-<a href="https://github.com/cwandev"><img src="https://avatars.githubusercontent.com/u/22477554?v=4" width="60px" alt="cwandev" /></a>
-<a href="https://github.com/ljt990218"><img src="https://avatars.githubusercontent.com/u/50509815?v=4" width="60px" alt="ljt990218" /></a>
-<a href="https://github.com/wswmsword"><img src="https://avatars.githubusercontent.com/u/26893092?v=4" width="60px" alt="wswmsword" /></a>
-<a href="https://github.com/weiq"><img src="https://avatars.githubusercontent.com/u/1697158?v=4" width="60px" alt="weiq" /></a>
-<a href="https://github.com/SublimeCT"><img src="https://avatars.githubusercontent.com/u/20380890?v=4" width="60px" alt="SublimeCT" /></a>
-<a href="https://github.com/ReginYuan"><img src="https://avatars.githubusercontent.com/u/49477488?v=4" width="60px" alt="ReginYuan" /></a>
-<a href="https://github.com/smartsf"><img src="https://avatars.githubusercontent.com/u/19995400?v=4" width="60px" alt="smartsf" /></a>
-<a href="https://github.com/Kysen777"><img src="https://avatars.githubusercontent.com/u/63892082?v=4" width="60px" alt="Kysen777" /></a>
-<a href="https://github.com/Leezon"><img src="https://avatars.githubusercontent.com/u/38120280?v=4" width="60px" alt="Leezon" /></a>
-<a href="https://github.com/AlphaYoung111"><img src="https://avatars.githubusercontent.com/u/54132313?v=4" width="60px" alt="AlphaYoung111" /></a>
-<a href="https://github.com/leo4developer"><img src="https://avatars.githubusercontent.com/u/15160478?v=4" width="60px" alt="leo4developer" /></a>
-<a href="https://github.com/InsHomePgup"><img src="https://avatars.githubusercontent.com/u/47906083?v=4" width="60px" alt="InsHomePgup" /></a>
-<a href="https://github.com/wowping"><img src="https://avatars.githubusercontent.com/u/137802961?v=4" width="60px" alt="wowping" /></a>
-<a href="https://github.com/ChunyuPCY"><img src="https://avatars.githubusercontent.com/u/21986942?v=4" width="60px" alt="ChunyuPCY" /></a>
-<a href="https://github.com/qiyue2015"><img src="https://avatars.githubusercontent.com/u/11554433?v=4" width="60px" alt="qiyue2015" /></a>
-<a href="https://github.com/pyQianYi"><img src="https://avatars.githubusercontent.com/u/57526688?v=4" width="60px" alt="pyQianYi" /></a>
-<a href="https://github.com/xyy94813"><img src="https://avatars.githubusercontent.com/u/17971352?v=4" width="60px" alt="xyy94813" /></a>
-<a href="https://github.com/faukwaa"><img src="https://avatars.githubusercontent.com/u/133618995?v=4" width="60px" alt="faukwaa" /></a>
-<a href="https://github.com/chensongni"><img src="https://avatars.githubusercontent.com/u/18071921?v=4" width="60px" alt="chensongni" /></a>
-<a href="https://github.com/csheng-github"><img src="https://avatars.githubusercontent.com/u/88492404?v=4" width="60px" alt="csheng-github" /></a>
-<a href="https://github.com/LostElkByte"><img src="https://avatars.githubusercontent.com/u/24487727?v=4" width="60px" alt="LostElkByte" /></a>
-<a href="https://github.com/xuxichen"><img src="https://avatars.githubusercontent.com/u/18108140?v=4" width="60px" alt="xuxichen" /></a>
-<a href="https://github.com/1411430556"><img src="https://avatars.githubusercontent.com/u/67215517?v=4" width="60px" alt="1411430556" /></a>
-<a href="https://github.com/Jiangmenghao"><img src="https://avatars.githubusercontent.com/u/24779280?v=4" width="60px" alt="Jiangmenghao" /></a>
-<a href="https://github.com/XingXiaoWu"><img src="https://avatars.githubusercontent.com/u/22769131?v=4" width="60px" alt="Jiangmenghao" /></a>
-<a href="https://github.com/moduvoice"><img src="https://avatars.githubusercontent.com/u/291867022?v=4" width="60px" alt="moduvoice" /></a>
-</p>
+路由由 Vue Router 根据 `src/pages` 目录自动生成，不需要手动注册：
+
+| 文件                        | 路由        |
+| --------------------------- | ----------- |
+| `src/pages/index.vue`       | `/`         |
+| `src/pages/about/index.vue` | `/about`    |
+| `src/pages/user/[id].vue`   | `/user/:id` |
+| `src/pages/[...all].vue`    | 404 兜底    |
+
+每个页面用 `<route>` 自定义块声明路由名和 meta：
+
+```vue
+<route lang="json5">
+{
+  name: 'About',
+  meta: {
+    keepAlive: false,
+  },
+}
+</route>
+```
+
+`name` 同时会用于页面标题。导航栏标题和 `document.title` 都读取语言包里的 `navbar.<路由名>`，所以新增页面时要在 `src/locales/*.json` 中补上：
+
+```json
+{
+  "navbar": {
+    "About": "关于"
+  }
+}
+```
+
+路由类型（`src/types/route-map.d.ts`）会在 dev 时自动生成，`router.push({ name: 'About' })` 有完整的类型提示。
+
+### 根页面（隐藏返回按钮）
+
+在 [src/config/routes.ts](./src/config/routes.ts) 中声明的路由名，导航栏不会显示左侧返回箭头：
+
+```ts
+export const rootRouteList: readonly string[] = [
+  'Home',
+]
+```
+
+### KeepAlive 页面缓存
+
+需要两步：
+
+1. 在 `<route>` 块中开启 `keepAlive`；
+2. 用 `defineOptions` 设置组件 `name`，**必须与路由 `name` 完全一致**。`<keep-alive :include>` 匹配的是组件名。
+
+```vue
+<script setup lang="ts">
+defineOptions({
+  name: 'List',
+})
+</script>
+
+<route lang="json5">
+{
+  name: 'List',
+  meta: {
+    keepAlive: true,
+  },
+}
+</route>
+```
+
+实现原理：全局前置守卫（[src/router/index.ts](./src/router/index.ts)）在进入页面时，把 `meta.keepAlive` 为 `true` 的路由名写入 [routeCache store](./src/stores/modules/routeCache.ts)，`App.vue` 再把这个列表传给 `<keep-alive :include>`。
+
+如果需要在某个时机清除缓存，可以在 store 里加一个移除方法，从 `routeCaches` 中删掉对应路由名。
+
+### 全局守卫
+
+[src/router/index.ts](./src/router/index.ts) 中的 `beforeEach` 负责进度条、页面缓存和页面标题，登录校验之类的逻辑也加在这里。
+
+## 网络请求
+
+[src/utils/request.ts](./src/utils/request.ts) 封装了 axios：
+
+- `baseURL` 读取环境变量 `VITE_APP_API_BASE_URL`
+- 请求拦截器会把 `localStorage` 中 `access_token` 的值放到请求头 `Access-Token` 中（键名见 `REQUEST_TOKEN_KEY` 和 `src/stores/mutation-type.ts`）
+- 响应拦截器直接返回 `response.data`
+- 403 / 401 时会弹出 Vant `Notify` 提示
+
+在 `src/api/` 中定义接口：
+
+```ts
+import request from '@/utils/request'
+
+interface Item {
+  id: number
+}
+
+export function getList(params: { page: number }) {
+  return request.get<Item[]>('/list', { params })
+}
+```
+
+### 开发代理
+
+在 [vite.config.ts](./vite.config.ts) 的 `server.proxy` 中填写后端地址，`/api` 前缀会在转发时去掉：
+
+```ts
+const server = {
+  proxy: {
+    '/api': {
+      target: 'http://your-backend.com',
+      changeOrigin: true,
+      rewrite: path => path.replace(/^\/api/, ''),
+    },
+  },
+}
+```
+
+## Mock
+
+使用 [vite-plugin-mock-dev-server](https://github.com/pengzhanbo/vite-plugin-mock-dev-server)，仅在 `pnpm dev` 时生效。在 `mock/modules/` 下新建 `xxx.mock.ts`：
+
+```ts
+import { defineMock } from 'vite-plugin-mock-dev-server'
+import { builder } from '../util'
+
+export default defineMock({
+  url: '/api/list',
+  delay: 300,
+  body: () => builder([{ id: 1 }]),
+})
+```
+
+匹配到 Mock 的请求会直接返回 Mock 数据，没有匹配到的请求才会走上面的代理。
+
+## 环境变量
+
+| 文件               | 生效场景                     |
+| ------------------ | ---------------------------- |
+| `.env`             | 所有模式                     |
+| `.env.development` | `pnpm dev`、`pnpm build:dev` |
+| `.env.production`  | `pnpm build:pro`             |
+
+| 变量                    | 说明                                                                             |
+| ----------------------- | -------------------------------------------------------------------------------- |
+| `VITE_APP_PUBLIC_PATH`  | 部署的公共路径（Vite `base` 和路由 history 的 base），部署在子目录时改为 `/sub/` |
+| `VITE_APP_API_BASE_URL` | 接口请求前缀                                                                     |
+| `VITE_APP_OUT_DIR`      | 构建输出目录，默认 `dist`                                                        |
+| `VITE_APP_VCONSOLE`     | 是否启用 vConsole 调试面板                                                       |
+
+新增的变量必须以 `VITE_` 开头，才能在代码中通过 `import.meta.env.VITE_XXX` 读取。
+
+## vConsole
+
+在真机上调试时，把 `.env`（或对应模式的 env 文件）中的 `VITE_APP_VCONSOLE` 改为 `true`，然后重启。vConsole 的主题会跟随深色模式自动切换。
+
+## 深色模式
+
+[src/composables/dark.ts](./src/composables/dark.ts) 导出的函数已被自动导入，可以直接使用：
+
+```ts
+isDark.value // 当前是否为深色
+toggleDark() // 切换深色 / 浅色
+```
+
+- 默认跟随系统设置，用户手动切换后会记在 `localStorage` 中
+- `App.vue` 通过 `<van-config-provider :theme>` 让 Vant 组件同步切换
+- UnoCSS 中可以使用 `dark:` 前缀，例如 `class="bg-white dark:bg-black"`
+- `index.html` 中的内联脚本会在页面加载前设置 `dark` 类，避免页面闪烁
+
+## 主题与样式
+
+- 全局样式：[src/styles/app.less](./src/styles/app.less)
+- Vant 主题变量覆盖：[src/styles/var.less](./src/styles/var.less)，写在 `:root:root` 下以提高优先级，可用变量见 [Vant 主题定制](https://vant-ui.github.io/vant/#/zh-CN/config-provider)
+- 原子化 CSS：[UnoCSS](https://unocss.dev/)（Wind4 预设，兼容 Tailwind 写法），支持 attributify 写法；图标使用 `i-carbon:xxx`，图标库为 [Carbon](https://icones.js.org/collection/carbon)
+
+## 国际化
+
+- 语言包在 `src/locales/`，默认提供 `zh-CN`、`en-US`、`ko-KR`
+- 可选语言列表和默认语言在 [src/utils/i18n.ts](./src/utils/i18n.ts) 中配置（`languageColumns`、`FALLBACK_LOCALE`），Vant 组件的语言会同步切换
+- 模板中使用 `$t('key')`，脚本中使用 `const { t } = useI18n()`
+- 切换语言：`locale.value = 'en-US'`（`locale` 已被自动导入）
+
+**不需要多语言时**：可以从 `languageColumns` 和 `vantLocales` 中删掉多余的语言，并删除对应的 json 文件。
+
+## 自动导入
+
+以下内容可以直接使用，无需 `import`：
+
+- `vue`、`vue-router`、`@vueuse/core`、`vue-i18n`（`useI18n`）、`@unhead/vue`（`useHead` 等）的 API
+- `src/composables/` 下导出的函数
+- `src/components/` 下的组件，以及所有 Vant 组件（`<van-button>` 等）
+
+> Vant 中以函数形式调用的组件（`showToast`、`showDialog`、`showNotify`、`showImagePreview`）的样式已在 `src/main.ts` 中手动引入。
+
+## 状态管理
+
+`src/stores/modules/` 下新建 store，在 [src/stores/index.ts](./src/stores/index.ts) 中导出。已集成 [pinia-plugin-persistedstate](https://prazdevs.github.io/pinia-plugin-persistedstate/zh/)，需要持久化时在 store 的第三个参数中加上 `{ persist: true }`。
+
+## 部署
+
+执行 `pnpm build:pro`，产物在 `dist/` 中。路由使用 history 模式，服务器需要把所有路径回退到 `index.html`，以 Nginx 为例：
+
+```nginx
+location / {
+  try_files $uri $uri/ /index.html;
+}
+```
 
 ## License
 
-[MIT](./LICENSE) License
-
-<p align="right">
-  <a href="#top">⬆️ Back to Top</a>
-</p>
+[MIT](./LICENSE)

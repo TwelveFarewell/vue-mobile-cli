@@ -1,8 +1,6 @@
 const include = [
   'axios',
-  'echarts',
   'lodash-es',
-  'resize-detector',
   'vant/es',
   'vant/es/cell-group/style/index',
   'vant/es/popup/style/index',
@@ -20,8 +18,6 @@ const include = [
   'vant/es/notify/style/index',
   'vant/es/config-provider/style/index',
   'vant/es/nav-bar/style/index',
-  'vant/es/tabbar/style/index',
-  'vant/es/tabbar-item/style/index',
   'vant/es/list/style/index',
   'vant/es/text-ellipsis/style/index',
   'vue-router/experimental',

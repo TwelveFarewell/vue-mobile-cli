@@ -1,10 +1,15 @@
 {
-  "name": "vue3-vant-mobile",
+  "name": "vue-mobile-cli",
   "type": "module",
-  "version": "3.16.0",
+  "version": "0.1.0",
   "packageManager": "pnpm@12.11.2",
-  "description": "An mobile web apps template based on the Vue 3 ecosystem",
+  "description": "A simple H5 mobile template based on Vue 3 + Vant",
+  "author": "TwelveFarewell",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/TwelveFarewell/vue-mobile-cli"
+  },
   "engines": {
     "node": ">=22.23.0",
     "pnpm": ">=12.11.2"
@@ -27,12 +32,10 @@
     "@vant/use": "^1.6.0",
     "@vueuse/core": "^15.0.0",
     "axios": "^1.20.0",
-    "echarts": "^6.1.0",
     "lodash-es": "^4.18.1",
     "nprogress": "^0.2.0",
     "pinia": "^4.0.3",
     "pinia-plugin-persistedstate": "^4.7.1",
-    "resize-detector": "^0.3.0",
     "vant": "^4.10.2",
     "vconsole": "^3.15.1",
     "vue": "^3.5.43",
